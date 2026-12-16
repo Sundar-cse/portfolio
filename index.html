@@ -1,96 +1,230 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Student Portfolio</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="certificates.css">
-    <link rel="stylesheet" href="font.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f0e8">
+  <meta name="description" content="Sundar — Computer Science student, curious builder, and maker of small web experiments.">
+  <title>Sundar — CSE Student & Builder</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="blob blob-1"></div>
-    <div class="blob blob-2"></div>
-    <div class="blob blob-3"></div>
-
-    <nav class="navbar glass">
-        <div class="logo" id="navName">Your Name</div>
-        <div class="nav-links">
-            <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a>
-            <a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#contact">Contact</a>
-        </div>
-        <button class="menu-btn" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></button>
+  <div class="page-noise" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#top" aria-label="Sundar, back to top">sundar<span>.</span>dev</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="#work">Work <i>01</i></a>
+      <a href="#about">About <i>02</i></a>
+      <a href="#journey">Journey <i>03</i></a>
+      <a href="#contact">Contact <i>04</i></a>
     </nav>
+    <a class="header-github" href="https://github.com/Sundar-cse" target="_blank" rel="noreferrer">GITHUB <span>↗</span></a>
+  </header>
 
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <div class="status"><span class="status-dot"></span>Available for opportunities</div>
-            <p class="hello">Hello, I'm</p>
-            <h1 id="heroName">Sundar</h1>
-            <h2 id="heroRole"> I'm a <span id="typingText"></span><span class="typing-cursor">|</span></h2>
+  <main id="top">
+    <section class="hero section-wrap">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> COMPUTER SCIENCE STUDENT <span class="eyebrow-line"></span> PORTFOLIO / 2026</p>
+        <h1>Curious<br>by nature<span class="lime-mark">.</span><br><span class="outline-word">Builder</span><br>by practice<span class="lime-mark">.</span></h1>
+        <div class="hero-bottom">
+          <p class="hero-intro">I'm Sundar — a CSE student who likes turning ideas into working things. I learn by building, testing, getting stuck, and figuring out the next step.</p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#work">Explore my work <span>↘</span></a>
+            <a class="text-link" href="https://github.com/Sundar-cse" target="_blank" rel="noreferrer">More experiments on GitHub ↗</a>
+          </div>
+        </div>
+      </div>
 
-            <p id="heroBio" class="hero-description">I’m a student interested in technology, web development and building creative digital experiences.</p>
-            <div class="hero-buttons">
-                <a href="#projects" class="btn primary">View My Work <i class="fa-solid fa-arrow-right"></i></a>
-                <a href="#contact" class="btn secondary">Contact Me</a>
+      <aside class="hero-art" aria-label="A small snapshot of my developer workspace">
+        <div class="art-topline"><span>FIG. 01 — THE WORKBENCH</span><span>EST. 2024</span></div>
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="asterisk" aria-hidden="true">✳</div>
+        <div class="sticker sticker-lime">MAKE<br>IT WORK.</div>
+        <div class="terminal-card">
+          <div class="terminal-bar"><span></span><span></span><span></span><small>daily-log.js</small></div>
+          <div class="terminal-code">
+            <p><b>01</b> <em>const</em> interests = [</p>
+            <p><b>02</b> &nbsp; "web development",</p>
+            <p><b>03</b> &nbsp; "cybersecurity",</p>
+            <p><b>04</b> &nbsp; "creative coding"</p>
+            <p><b>05</b> ];</p>
+            <p class="terminal-gap"><b>06</b> <em>while</em> (curious) {</p>
+            <p><b>07</b> &nbsp; keepBuilding();</p>
+            <p><b>08</b> }</p>
+          </div>
+          <div class="terminal-foot"><span class="live-dot"></span> LEARNING IN PUBLIC <span>● ● ●</span></div>
+        </div>
+        <div class="art-caption"><span>NO. 001</span><span>A WORK IN PROGRESS — ALWAYS.</span></div>
+      </aside>
+      <div class="hero-side-note">SCROLL TO EXPLORE <span>↓</span></div>
+    </section>
+
+    <div class="ticker" aria-label="Areas of interest">
+      <div class="ticker-track">
+        <span>WEB DEVELOPMENT</span><b>✳</b><span>JAVASCRIPT</span><b>✳</b><span>CYBERSECURITY</span><b>✳</b><span>CREATIVE CODING</span><b>✳</b><span>WEB DEVELOPMENT</span><b>✳</b><span>JAVASCRIPT</span><b>✳</b><span>CYBERSECURITY</span><b>✳</b><span>CREATIVE CODING</span><b>✳</b>
+      </div>
+    </div>
+
+    <section class="work-section section-wrap" id="work">
+      <div class="section-heading" data-reveal>
+        <div><p class="eyebrow">01 / SELECTED WORK</p><h2>Things I've<br><span class="serif-italic">put together.</span></h2></div>
+        <p class="section-aside">A few builds, experiments and problem-solving detours. Each one taught me something different.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card project-weather" data-reveal>
+          <div class="project-visual weather-visual">
+            <div class="visual-label">01 — WEB APP</div>
+            <div class="weather-window">
+              <div class="weather-top"><span>WEATHER / NOW</span><span>⌕</span></div>
+              <div class="weather-city">Chennai <small>India</small></div>
+              <div class="weather-main"><span class="sun-icon">☼</span><strong>31°</strong></div>
+              <div class="weather-desc">A little warm today.</div>
+              <div class="weather-rule"></div>
+              <div class="weather-stats"><span>HUMIDITY <b>—</b></span><span>WIND <b>—</b></span></div>
             </div>
-            <div class="socials">
-                <a id="githubLink" href="#" target="_blank"><i class="fa-brands fa-github"></i></a>
-                <a id="linkedinLink" href="#" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
-                <a id="emailLink" href="#"><i class="fa-solid fa-envelope"></i></a>
-                <a id="InstagramLink" href="#" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+            <span class="visual-stamp">LIVE<br>DATA</span>
+          </div>
+          <div class="project-info">
+            <div class="project-title-row"><h3>Weather, without the noise.</h3><span class="project-index">01</span></div>
+            <p>A responsive weather app built around city search and live data from Open-Meteo. I worked through geocoding, API responses and updating the interface with JavaScript.</p>
+            <div class="tag-row"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Open-Meteo API</span></div>
+            <div class="project-links"><a href="https://sundar-cse.github.io/weather-vibed/" target="_blank" rel="noreferrer">TRY THE APP ↗</a><a href="https://github.com/Sundar-cse/weather-vibed" target="_blank" rel="noreferrer">SOURCE CODE ↗</a></div>
+          </div>
+        </article>
+
+        <article class="project-card project-bug" data-reveal>
+          <div class="project-visual bug-visual">
+            <div class="visual-label">02 — CODING CHALLENGE</div>
+            <div class="bug-window">
+              <div class="bug-window-head"><span>BUG_404.exe</span><span>•••</span></div>
+              <div class="bug-title">DEBUG YOUR<br><strong>THINKING<span>_</span></strong></div>
+              <div class="bug-progress"><i></i></div>
+              <div class="bug-meta"><span>PYTHON / JAVA</span><span>10:00</span></div>
+              <div class="bug-score"><b>60</b><small>POINTS<br>AVAILABLE</small></div>
             </div>
-        </div>
-        <div class="hero-card glass">
-            <div class="profile-circle"><i class="fa-solid fa-user-graduate"></i></div>
-            <h3 id="cardName">Sundar</h3><p id="cardCourse">B.E Computer Science</p>
-            <div class="mini-stats">
-                <div><strong id="projectCount">0</strong><span>Projects</span></div>
-                <div><strong id="certCount">0</strong><span>Certificates</span></div>
-                <div><strong id="skillCount">0</strong><span>Skills</span></div>
+            <span class="bug-cross">×</span>
+          </div>
+          <div class="project-info">
+            <div class="project-title-row"><h3>BUG-404</h3><span class="project-index">02</span></div>
+            <p>A timed coding challenge project with Python and Java questions, a leaderboard and a Google Apps Script backend. Built as an experiment in making practice feel like a small event.</p>
+            <div class="tag-row"><span>Java</span><span>Python</span><span>JavaScript</span><span>Apps Script</span></div>
+            <div class="project-links"><a href="https://sundar-cse.github.io/bug/" target="_blank" rel="noreferrer">OPEN PROJECT ↗</a><a href="https://github.com/Sundar-cse/Bug" target="_blank" rel="noreferrer">SOURCE CODE ↗</a></div>
+          </div>
+        </article>
+
+        <article class="project-card project-sandbox" data-reveal>
+          <div class="project-visual sandbox-visual">
+            <div class="visual-label">03 — THREE.JS EXPERIMENT</div>
+            <div class="island-scene">
+              <div class="island-sun"></div><div class="island-cloud cloud-a"></div><div class="island-cloud cloud-b"></div>
+              <div class="island-base"></div><div class="island-top"></div><div class="island-tree tree-a"></div><div class="island-tree tree-b"></div><div class="island-tree tree-c"></div>
+              <div class="island-block block-a"></div><div class="island-block block-b"></div>
             </div>
-        </div>
+            <span class="sandbox-caption">A SMALL WORLD<br>IN THE BROWSER</span>
+          </div>
+          <div class="project-info">
+            <div class="project-title-row"><h3>Little Block World</h3><span class="project-index">03</span></div>
+            <p>A low-poly 3D sandbox made with Three.js. An ongoing browser-game experiment exploring simple worlds, block interaction and controls for both keyboard and mobile.</p>
+            <div class="tag-row"><span>Three.js</span><span>JavaScript</span><span>3D</span><span>Game experiment</span></div>
+            <div class="project-links"><a href="https://sundar-cse.github.io/portfolio/sandbox/" target="_blank" rel="noreferrer">PLAY THE EXPERIMENT ↗</a><a href="https://github.com/Sundar-cse/portfolio" target="_blank" rel="noreferrer">REPOSITORY ↗</a></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="workbench" data-reveal>
+        <div class="workbench-icon">↗</div>
+        <div><p class="eyebrow">CURRENTLY ON THE WORKBENCH</p><h3>A routine timer app</h3><p>Building a small Android routine timer in MIT App Inventor — one task, one countdown, one step at a time. Still in progress.</p></div>
+        <span class="workbench-status"><i></i> IN PROGRESS</span>
+      </div>
     </section>
 
-    <section id="about" class="section">
-        <div class="section-title"><span>01</span><h2>About Me</h2></div>
-        <div class="about-grid">
-            <div class="glass about-card"><i class="fa-solid fa-code icon"></i><h3>Who I Am</h3><p id="aboutText">I am a motivated student who enjoys learning new technologies and turning ideas into useful projects.</p></div>
-            <div class="glass about-card"><i class="fa-solid fa-lightbulb icon"></i><h3>My Goal</h3><p>My goal is to continuously improve my technical skills, work on meaningful projects and begin my professional journey in the technology industry.</p></div>
-            <div class="glass about-card"><i class="fa-solid fa-rocket icon"></i><h3>What I Do</h3><p>Web development, programming, UI design, problem solving and exploring emerging technologies.</p></div>
+    <section class="about-section section-wrap" id="about">
+      <div class="about-left" data-reveal>
+        <p class="eyebrow">02 / A LITTLE CONTEXT</p>
+        <h2>Not an expert.<br><span class="serif-italic">A curious student.</span></h2>
+        <p class="about-lead">I'm pursuing a B.E. in Computer Science. Most of my learning happens outside the lecture notes: trying an idea, searching for why it broke, and making it work a little better.</p>
+        <p class="about-small">I'm especially interested in the overlap between software, the web and security. I like projects that let me learn something new instead of just following a tutorial line by line.</p>
+        <a class="underlined-link" href="https://github.com/Sundar-cse" target="_blank" rel="noreferrer">FOLLOW THE BUILD LOG ON GITHUB ↗</a>
+      </div>
+      <div class="about-right" data-reveal>
+        <div class="note-card">
+          <div class="note-pin"></div>
+          <p class="note-kicker">A NOTE TO SELF / 001</p>
+          <p class="note-quote">"Start small.<br>Make it work.<br>Understand why."</p>
+          <div class="note-sign">— the process</div>
+          <span class="note-doodle">✳</span>
         </div>
+        <div class="toolbox">
+          <p class="eyebrow">TOOLS I'VE BEEN USING</p>
+          <div class="tool-list"><span>HTML / CSS</span><span>JavaScript</span><span>Python</span><span>Java</span><span>Git & GitHub</span><span>Three.js</span><span>MIT App Inventor</span><span>Open-Meteo API</span></div>
+          <p class="tool-note">A snapshot of what I've used in coursework and personal projects — not a list of mastery claims.</p>
+        </div>
+      </div>
     </section>
 
-    <section id="skills" class="section"><div class="section-title"><span>02</span><h2>My Skills</h2></div><div id="skillsContainer" class="skills-grid"></div></section>
-    <section id="projects" class="section"><div class="section-title"><span>03</span><h2>Featured Projects</h2></div><div id="projectsContainer" class="projects-grid"></div></section>
-    
-    <section id="sandbox-game" class="section">
-        <div class="section-title"><span>03A</span><h2>Browser Game Lab</h2></div>
-        <div class="glass about-card" style="text-align:center;max-width:850px;margin:0 auto;padding:clamp(24px,5vw,42px)">
-            <i class="fa-solid fa-cubes icon" style="font-size:2.5rem"></i>
-            <h3>Little Block World — 3D Sandbox</h3>
-            <p>Explore a colorful low-poly island, collect blocks, and build your own little world. A Three.js browser-game experiment with mobile and keyboard controls.</p>
-            <a href="/portfolio/sandbox/" class="btn primary" style="display:inline-flex;margin-top:12px">Play 3D Sandbox <i class="fa-solid fa-gamepad"></i></a>
-            <p style="font-size:.85rem;opacity:.7;margin-top:12px">Testing build · Opens as a separate page</p>
-        </div>
+    <section class="journey-section section-wrap" id="journey">
+      <div class="section-heading" data-reveal>
+        <div><p class="eyebrow">03 / THE LEARNING LOG</p><h2>Progress, not<br><span class="serif-italic">a straight line.</span></h2></div>
+        <p class="section-aside">A few milestones from my student journey so far. More chapters are being written.</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item" data-reveal><span class="timeline-year">2024</span><div class="timeline-marker"></div><div><h3>Started the CSE journey</h3><p>Began my B.E. in Computer Science and started exploring programming beyond the classroom.</p></div><span class="timeline-type">EDUCATION</span></article>
+        <article class="timeline-item" data-reveal><span class="timeline-year">2025</span><div class="timeline-marker"></div><div><h3>Started building for the web</h3><p>Worked on small HTML, CSS and JavaScript projects, including a weather app and my personal portfolio.</p></div><span class="timeline-type">PROJECTS</span></article>
+        <article class="timeline-item timeline-highlight" data-reveal><span class="timeline-year">2026</span><div class="timeline-marker"></div><div><h3>Cyber Security and Privacy — NPTEL</h3><p>Scored 90% and earned the Elite + Gold certificate, with a Top 5% position. My first NPTEL exam attempt.</p></div><span class="timeline-type">MILESTONE</span></article>
+        <article class="timeline-item" data-reveal><span class="timeline-year">NOW</span><div class="timeline-marker"></div><div><h3>Learning by making</h3><p>Exploring browser games, cybersecurity concepts and small tools that solve everyday problems.</p></div><span class="timeline-type">IN PROGRESS</span></article>
+      </div>
+      <div class="nptel-card" data-reveal>
+        <div class="nptel-seal">NPTEL<br><b>★</b><br>GOLD</div>
+        <div class="nptel-copy"><p class="eyebrow">A PROUD LEARNING MILESTONE</p><h3>Cyber Security and Privacy</h3><p>90% score <span>·</span> Elite + Gold <span>·</span> Top 5%</p></div>
+        <span class="nptel-year">2026</span>
+      </div>
     </section>
 
-    <section id="certifications" class="section"><div class="section-title"><span>04</span><h2>Certifications</h2></div><div id="certificationsContainer" class="certifications-grid"></div></section>
-    <section id="education" class="section"><div class="section-title"><span>05</span><h2>Education</h2></div><div id="educationContainer" class="timeline"></div></section>
-
-    <section id="contact" class="section contact-section">
-        <div class="glass contact-card">
-            <div class="section-title"><span>06</span><h2>Let's Connect</h2></div>
-            <p>Interested in working together or just want to say hello? Feel free to reach out.</p>
-            <a id="contactEmail" href="#" class="btn primary"><i class="fa-solid fa-paper-plane"></i> Send Me an Email</a>
-        </div>
+    <section class="cert-section section-wrap" id="certificates">
+      <div class="section-heading" data-reveal>
+        <div><p class="eyebrow">04 / CERTIFICATES</p><h2>Proof of<br><span class="serif-italic">learning.</span></h2></div>
+        <p class="section-aside">A few courses I've completed along the way. Tap a certificate to take a closer look.</p>
+      </div>
+      <div class="certificate-grid">
+        <button class="certificate-card" type="button" data-cert="assets/certificates/certificate-01.jpg" data-title="Cybersecurity Overview" data-reveal>
+          <span class="certificate-image"><img src="assets/certificates/certificate-01.jpg" alt="Cybersecurity Overview certificate" loading="lazy"></span>
+          <span class="certificate-meta"><span><b>Cybersecurity Overview</b><small>Infosys Springboard</small></span><i>↗</i></span>
+        </button>
+        <button class="certificate-card" type="button" data-cert="assets/certificates/certificate-02.png" data-title="Google AI Essentials" data-reveal>
+          <span class="certificate-image"><img src="assets/certificates/certificate-02.png" alt="Google AI Essentials certificate" loading="lazy"></span>
+          <span class="certificate-meta"><span><b>Google AI Essentials</b><small>Google</small></span><i>↗</i></span>
+        </button>
+        <button class="certificate-card" type="button" data-cert="assets/certificates/certificate-03.jpg" data-title="Foundations of Cybersecurity" data-reveal>
+          <span class="certificate-image"><img src="assets/certificates/certificate-03.jpg" alt="Foundations of Cybersecurity certificate" loading="lazy"></span>
+          <span class="certificate-meta"><span><b>Foundations of Cybersecurity</b><small>Google</small></span><i>↗</i></span>
+        </button>
+      </div>
+      <dialog class="certificate-dialog" aria-label="Certificate preview">
+        <div class="dialog-top"><span class="dialog-title">CERTIFICATE PREVIEW</span><button class="dialog-close" type="button" aria-label="Close preview">×</button></div>
+        <img src="" alt="">
+        <p></p>
+      </dialog>
     </section>
 
-    <footer><p>© <span id="year"></span> <span id="footerName">Sundar</span>. Built with passion &amp; code.</p></footer>
-    <script src="script.js?v=20260930"></script>
+    <section class="contact-section section-wrap" id="contact">
+      <div class="contact-panel" data-reveal>
+        <div class="contact-top"><p class="eyebrow">05 / SAY HELLO</p><span>OPEN TAB — 001</span></div>
+        <h2>Have an idea?<br><span class="serif-italic">Let's figure it out.</span></h2>
+        <p class="contact-copy">I'm always interested in learning about interesting projects, useful tools and new things to explore.</p>
+        <a class="contact-email" href="mailto:sundarkvp2@gmail.com">sundarkvp2@gmail.com <span>↗</span></a>
+        <div class="contact-bottom"><div class="social-links"><a href="https://github.com/Sundar-cse" target="_blank" rel="noreferrer">GITHUB ↗</a><a href="https://www.linkedin.com/in/sundar-m-6908b0302/" target="_blank" rel="noreferrer">LINKEDIN ↗</a><a href="https://www.instagram.com/sundar_cse21/" target="_blank" rel="noreferrer">INSTAGRAM ↗</a></div><span class="contact-stamp">LET'S<br>BUILD.</span></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><a class="wordmark" href="#top">sundar<span>.</span>dev</a><p>Designed, built & updated by Sundar.</p><span>© <span id="year"></span> — STILL FIGURING THINGS OUT.</span></footer>
+  <script src="script.js"></script>
 </body>
 </html>
